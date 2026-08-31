@@ -26,61 +26,61 @@ export const Card: React.FC<CardProps> = ({
 };
 
 export const CardVariant0: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant1: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant2: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant3: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant4: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant5: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant6: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant7: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant8: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant9: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant10: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant11: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant12: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant13: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Card {...props} />;
 };
 
 export const CardVariant14: React.FC<CardProps> = (props) => {
-  return <Card {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Card {...props} />;
 };

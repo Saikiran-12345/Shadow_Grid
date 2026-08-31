@@ -16,10 +16,10 @@ export const useFireLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Fire' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
-    if ('Fire' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
-    if ('Fire' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
-    if ('Fire' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    if (String('Fire') === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if (String('Fire') === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if (String('Fire') === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if (String('Fire') === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
     return React.createElement('span', { className: 'text-xs opacity-30' }, 'FI');
   };
 

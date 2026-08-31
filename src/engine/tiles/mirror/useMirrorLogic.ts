@@ -16,10 +16,10 @@ export const useMirrorLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Mirror' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
-    if ('Mirror' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
-    if ('Mirror' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
-    if ('Mirror' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    if (String('Mirror') === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if (String('Mirror') === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if (String('Mirror') === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if (String('Mirror') === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
     return React.createElement('span', { className: 'text-xs opacity-30' }, 'MI');
   };
 

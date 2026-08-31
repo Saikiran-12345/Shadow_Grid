@@ -16,10 +16,10 @@ export const useBoostLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Boost' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
-    if ('Boost' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
-    if ('Boost' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
-    if ('Boost' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    if (String('Boost') === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if (String('Boost') === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if (String('Boost') === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if (String('Boost') === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
     return React.createElement('span', { className: 'text-xs opacity-30' }, 'BO');
   };
 

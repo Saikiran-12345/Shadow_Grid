@@ -26,61 +26,61 @@ export const Checkbox: React.FC<CheckboxProps> = ({
 };
 
 export const CheckboxVariant0: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant1: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant2: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant3: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant4: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant5: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant6: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant7: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant8: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant9: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant10: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant11: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant12: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant13: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Checkbox {...props} />;
 };
 
 export const CheckboxVariant14: React.FC<CheckboxProps> = (props) => {
-  return <Checkbox {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Checkbox {...props} />;
 };

@@ -26,61 +26,61 @@ export const Modal: React.FC<ModalProps> = ({
 };
 
 export const ModalVariant0: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant1: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant2: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant3: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant4: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant5: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant6: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant7: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant8: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant9: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant10: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant11: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant12: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant13: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Modal {...props} />;
 };
 
 export const ModalVariant14: React.FC<ModalProps> = (props) => {
-  return <Modal {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Modal {...props} />;
 };

@@ -26,61 +26,61 @@ export const Spinner: React.FC<SpinnerProps> = ({
 };
 
 export const SpinnerVariant0: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant1: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant2: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant3: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant4: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant5: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant6: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant7: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant8: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant9: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant10: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant11: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant12: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant13: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Spinner {...props} />;
 };
 
 export const SpinnerVariant14: React.FC<SpinnerProps> = (props) => {
-  return <Spinner {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Spinner {...props} />;
 };

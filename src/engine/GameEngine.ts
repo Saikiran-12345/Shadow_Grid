@@ -53,6 +53,8 @@ export const generateGrid = (levelId: number): Partial<GameState> => {
     }
   }
   
+  grid[0][0].isRevealed = true;
+  
   return {
     grid,
     playerPosition: { x: 0, y: 0 },

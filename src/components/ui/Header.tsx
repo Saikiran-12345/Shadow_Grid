@@ -26,61 +26,61 @@ export const Header: React.FC<HeaderProps> = ({
 };
 
 export const HeaderVariant0: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant1: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant2: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant3: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant4: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant5: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant6: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant7: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant8: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant9: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant10: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant11: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant12: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant13: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Header {...props} />;
 };
 
 export const HeaderVariant14: React.FC<HeaderProps> = (props) => {
-  return <Header {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Header {...props} />;
 };

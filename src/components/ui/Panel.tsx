@@ -26,61 +26,61 @@ export const Panel: React.FC<PanelProps> = ({
 };
 
 export const PanelVariant0: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant1: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant2: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant3: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant4: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant5: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant6: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant7: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant8: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant9: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant10: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant11: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant12: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant13: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Panel {...props} />;
 };
 
 export const PanelVariant14: React.FC<PanelProps> = (props) => {
-  return <Panel {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Panel {...props} />;
 };

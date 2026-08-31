@@ -16,10 +16,10 @@ export const useSlowLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Slow' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
-    if ('Slow' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
-    if ('Slow' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
-    if ('Slow' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    if (String('Slow') === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if (String('Slow') === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if (String('Slow') === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if (String('Slow') === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
     return React.createElement('span', { className: 'text-xs opacity-30' }, 'SL');
   };
 

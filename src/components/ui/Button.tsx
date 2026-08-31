@@ -26,61 +26,61 @@ export const Button: React.FC<ButtonProps> = ({
 };
 
 export const ButtonVariant0: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant1: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant2: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant3: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant4: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant5: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant6: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant7: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant8: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant9: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant10: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant11: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant12: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant13: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Button {...props} />;
 };
 
 export const ButtonVariant14: React.FC<ButtonProps> = (props) => {
-  return <Button {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Button {...props} />;
 };

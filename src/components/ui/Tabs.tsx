@@ -26,61 +26,61 @@ export const Tabs: React.FC<TabsProps> = ({
 };
 
 export const TabsVariant0: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant1: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant2: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant3: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant4: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant5: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant6: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant7: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant8: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant9: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant10: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant11: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant12: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant13: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Tabs {...props} />;
 };
 
 export const TabsVariant14: React.FC<TabsProps> = (props) => {
-  return <Tabs {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Tabs {...props} />;
 };

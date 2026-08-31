@@ -26,61 +26,61 @@ export const StatBox: React.FC<StatBoxProps> = ({
 };
 
 export const StatBoxVariant0: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant1: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant2: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant3: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant4: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant5: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant6: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant7: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant8: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant9: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant10: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant11: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant12: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant13: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <StatBox {...props} />;
 };
 
 export const StatBoxVariant14: React.FC<StatBoxProps> = (props) => {
-  return <StatBox {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <StatBox {...props} />;
 };

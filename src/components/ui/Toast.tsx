@@ -26,61 +26,61 @@ export const Toast: React.FC<ToastProps> = ({
 };
 
 export const ToastVariant0: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant1: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant2: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant3: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant4: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant5: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant6: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant7: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant8: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant9: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant10: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant11: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant12: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant13: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Toast {...props} />;
 };
 
 export const ToastVariant14: React.FC<ToastProps> = (props) => {
-  return <Toast {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Toast {...props} />;
 };

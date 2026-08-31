@@ -26,61 +26,61 @@ export const Divider: React.FC<DividerProps> = ({
 };
 
 export const DividerVariant0: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant1: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant2: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant3: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant4: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant5: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant6: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant7: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant8: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant9: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant10: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant11: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant12: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant13: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Divider {...props} />;
 };
 
 export const DividerVariant14: React.FC<DividerProps> = (props) => {
-  return <Divider {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Divider {...props} />;
 };

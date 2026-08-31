@@ -26,61 +26,61 @@ export const RadioGroup: React.FC<RadioGroupProps> = ({
 };
 
 export const RadioGroupVariant0: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant1: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant2: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant3: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant4: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant5: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant6: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant7: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant8: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant9: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant10: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant11: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant12: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant13: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <RadioGroup {...props} />;
 };
 
 export const RadioGroupVariant14: React.FC<RadioGroupProps> = (props) => {
-  return <RadioGroup {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <RadioGroup {...props} />;
 };

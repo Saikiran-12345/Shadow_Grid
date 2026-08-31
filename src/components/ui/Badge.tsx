@@ -26,61 +26,61 @@ export const Badge: React.FC<BadgeProps> = ({
 };
 
 export const BadgeVariant0: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant1: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant2: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant3: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant4: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant5: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant6: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant7: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant8: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant9: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant10: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant11: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant12: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant13: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Badge {...props} />;
 };
 
 export const BadgeVariant14: React.FC<BadgeProps> = (props) => {
-  return <Badge {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Badge {...props} />;
 };

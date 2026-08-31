@@ -26,61 +26,61 @@ export const Footer: React.FC<FooterProps> = ({
 };
 
 export const FooterVariant0: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant1: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant2: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant3: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant4: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant5: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant6: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant7: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant8: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant9: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant10: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant11: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant12: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant13: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Footer {...props} />;
 };
 
 export const FooterVariant14: React.FC<FooterProps> = (props) => {
-  return <Footer {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Footer {...props} />;
 };

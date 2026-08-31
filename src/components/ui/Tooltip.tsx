@@ -26,61 +26,61 @@ export const Tooltip: React.FC<TooltipProps> = ({
 };
 
 export const TooltipVariant0: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant1: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant2: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant3: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant4: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant5: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant6: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant7: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant8: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant9: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant10: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant11: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant12: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant13: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Tooltip {...props} />;
 };
 
 export const TooltipVariant14: React.FC<TooltipProps> = (props) => {
-  return <Tooltip {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Tooltip {...props} />;
 };

@@ -26,61 +26,61 @@ export const Avatar: React.FC<AvatarProps> = ({
 };
 
 export const AvatarVariant0: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant1: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant2: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant3: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant4: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant5: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant6: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant7: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant8: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant9: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant10: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.5 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant11: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.6 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant12: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.7 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant13: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.8 } as any} />;
+  return <Avatar {...props} />;
 };
 
 export const AvatarVariant14: React.FC<AvatarProps> = (props) => {
-  return <Avatar {...props} className={{ ...props.className, opacity: 0.9 } as any} />;
+  return <Avatar {...props} />;
 };
