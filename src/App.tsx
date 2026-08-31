@@ -1,5 +1,5 @@
 import React, { useReducer, useEffect } from 'react';
-import { createInitialState, generateGrid, movePlayer } from './engine/GameEngine';
+import { createInitialState, generateGrid, movePlayer, updateEnemies } from './engine/GameEngine';
 import { GameBoard } from './components/game/GameBoard';
 
 const gameReducer = (state: any, action: any) => {
@@ -9,10 +9,17 @@ const gameReducer = (state: any, action: any) => {
     case 'NEXT_LEVEL':
       return { ...state, ...generateGrid(state.level + 1), level: state.level + 1, status: 'playing', message: `Sector ${state.level + 1} Initiated` };
     case 'MOVE':
-      return movePlayer(state, action.payload.dx, action.payload.dy);
+      const movedState = movePlayer(state, action.payload.dx, action.payload.dy);
+      // Update enemies on every player move!
+      return updateEnemies(movedState);
     case 'TICK':
       if (state.status !== 'playing' || state.timeRemaining <= 0) return state;
-      return { ...state, timeRemaining: state.timeRemaining - 1 };
+      // Periodically update patrol enemies even if player doesn't move
+      const tickedState = { ...state, timeRemaining: state.timeRemaining - 1 };
+      if (state.timeRemaining % 2 === 0) {
+        return updateEnemies(tickedState);
+      }
+      return tickedState;
     default:
       return state;
   }
