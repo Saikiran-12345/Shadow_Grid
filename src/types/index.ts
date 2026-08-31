@@ -27,4 +27,5 @@ export interface GameState {
   score: number;
   timeRemaining: number;
   message: string;
+  stepCount: number;
 }

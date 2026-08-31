@@ -10,16 +10,17 @@ const gameReducer = (state: any, action: any) => {
       return { ...state, ...generateGrid(state.level + 1), level: state.level + 1, status: 'playing', message: `Sector ${state.level + 1} Initiated` };
     case 'MOVE':
       const movedState = movePlayer(state, action.payload.dx, action.payload.dy);
-      // Update enemies on every player move!
-      return updateEnemies(movedState);
+      // Turn-based: Enemies move only every OTHER step by the player to give the player a speed advantage!
+      const stepCount = (state.stepCount || 0) + 1;
+      let finalState = { ...movedState, stepCount };
+      if (stepCount % 2 === 0) {
+        finalState = updateEnemies(finalState);
+      }
+      return finalState;
     case 'TICK':
       if (state.status !== 'playing' || state.timeRemaining <= 0) return state;
-      // Periodically update patrol enemies even if player doesn't move
-      const tickedState = { ...state, timeRemaining: state.timeRemaining - 1 };
-      if (state.timeRemaining % 2 === 0) {
-        return updateEnemies(tickedState);
-      }
-      return tickedState;
+      // Enemies no longer move on raw time tick, preventing them from catching an idle player!
+      return { ...state, timeRemaining: state.timeRemaining - 1 };
     default:
       return state;
   }

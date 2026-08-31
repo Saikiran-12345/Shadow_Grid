@@ -9,12 +9,24 @@ export const createInitialState = (): GameState => ({
   exitPosition: { x: 0, y: 0 },
   enemies: [],
   hasKey: false,
-  lives: 3,
+  lives: 5, // Increased starting lives from 3 to 5
   energy: 0,
   score: 0,
   timeRemaining: 300,
-  message: 'Welcome to Shadow Grid'
+  message: 'System Online. Clear the Sector.',
+  stepCount: 0
 });
+
+// Utility to reveal a radius of tiles around the player
+export const revealPlayerRadius = (grid: TileData[][], px: number, py: number) => {
+  const height = grid.length;
+  const width = grid[0].length;
+  for (let y = Math.max(0, py - 1); y <= Math.min(height - 1, py + 1); y++) {
+    for (let x = Math.max(0, px - 1); x <= Math.min(width - 1, px + 1); x++) {
+      grid[y][x].isRevealed = true;
+    }
+  }
+};
 
 export const generateGrid = (levelId: number): Partial<GameState> => {
   const config = LevelData.find(l => l.id === levelId) || LevelData[0];
@@ -30,30 +42,31 @@ export const generateGrid = (levelId: number): Partial<GameState> => {
   
   // Set start tile
   grid[0][0].type = 'Safe';
-  grid[0][0].isRevealed = true;
+  revealPlayerRadius(grid, 0, 0); // Reveal starting surrounding tiles!
   
   // Place Exit
   const exitX = config.width - 1;
   const exitY = config.height - 1;
   grid[exitY][exitX].type = 'Exit';
-  grid[exitY][exitX].isRevealed = true; // Always show Exit so they know where to go!
+  grid[exitY][exitX].isRevealed = true;
   
   // Place a Door blocking the exit if level > 1
   if (levelId > 1) {
     grid[exitY - 1][exitX].type = 'Door';
     grid[exitY - 1][exitX].isRevealed = true;
     
-    // Place a Key
+    // Place a Key (Always visible on grid map to give players a goal)
     grid[0][config.width - 1].type = 'Key';
     grid[0][config.width - 1].isRevealed = true;
   }
   
-  // Place Traps
+  // Place Traps - ensuring a 2-tile safe zone around starting position (0,0)
   let trapsPlaced = 0;
   while (trapsPlaced < config.traps) {
     const tx = Math.floor(Math.random() * config.width);
     const ty = Math.floor(Math.random() * config.height);
-    if ((tx !== 0 || ty !== 0) && (tx !== exitX || ty !== exitY) && grid[ty][tx].type === 'Safe') {
+    const distToStart = tx + ty;
+    if (distToStart > 2 && (tx !== exitX || ty !== exitY) && grid[ty][tx].type === 'Safe') {
       grid[ty][tx].type = 'Trap';
       trapsPlaced++;
     }
@@ -64,7 +77,8 @@ export const generateGrid = (levelId: number): Partial<GameState> => {
   while (energyPlaced < config.energy) {
     const ex = Math.floor(Math.random() * config.width);
     const ey = Math.floor(Math.random() * config.height);
-    if ((ex !== 0 || ey !== 0) && (ex !== exitX || ey !== exitY) && grid[ey][ex].type === 'Safe') {
+    const distToStart = ex + ey;
+    if (distToStart > 2 && (ex !== exitX || ey !== exitY) && grid[ey][ex].type === 'Safe') {
       grid[ey][ex].type = 'Energy';
       energyPlaced++;
     }
@@ -78,22 +92,21 @@ export const generateGrid = (levelId: number): Partial<GameState> => {
     grid[exitY - 1][0].type = 'Portal';
     grid[exitY - 1][0].isRevealed = true;
 
-    // Lava
-    grid[2][2].type = 'Lava';
-    grid[2][2].isRevealed = true;
+    // Lava (avoid placing close to start)
+    grid[Math.min(config.height - 1, 3)][Math.min(config.width - 1, 3)].type = 'Lava';
+    grid[Math.min(config.height - 1, 3)][Math.min(config.width - 1, 3)].isRevealed = true;
 
     // Ice
-    grid[3][3].type = 'Ice';
-    grid[3][3].isRevealed = true;
+    grid[Math.min(config.height - 1, 4)][Math.min(config.width - 1, 4)].type = 'Ice';
+    grid[Math.min(config.height - 1, 4)][Math.min(config.width - 1, 4)].isRevealed = true;
   }
 
-  // Generate Enemies
+  // Generate Enemies (fewer, starting further away)
   const enemies: Enemy[] = [];
-  const enemyCount = Math.min(5, Math.max(1, Math.floor(levelId / 2)));
+  const enemyCount = Math.min(3, Math.max(1, Math.floor(levelId / 3))); // Fewer enemies
   for (let i = 0; i < enemyCount; i++) {
-    // Put enemies in random but non-start locations
-    const ex = Math.floor(Math.random() * (config.width - 3)) + 2;
-    const ey = Math.floor(Math.random() * (config.height - 3)) + 2;
+    const ex = Math.floor(Math.random() * (config.width - 4)) + 3;
+    const ey = Math.floor(Math.random() * (config.height - 4)) + 3;
     enemies.push({
       id: i,
       x: ex,
@@ -126,11 +139,11 @@ export const movePlayer = (state: GameState, dx: number, dy: number): GameState 
   const newGrid = [...state.grid.map(row => [...row])];
   const targetTile = newGrid[ny][nx];
   
-  if (targetTile.type === 'Wall') return state; // Obstacle wall
+  if (targetTile.type === 'Wall') return state; // Obstacle check
   
   // Door check
   if (targetTile.type === 'Door' && !state.hasKey) {
-    return { ...state, message: 'Door is locked! You need to find the KEY first.' };
+    return { ...state, message: 'Door is locked! Find the key.' };
   }
   
   // Slide on Ice
@@ -144,38 +157,47 @@ export const movePlayer = (state: GameState, dx: number, dy: number): GameState 
   }
 
   const newState = { ...state, playerPosition: { x: nx, y: ny } };
-  const currentTile = newGrid[ny][nx];
-  currentTile.isRevealed = true;
+  
+  // Reveal new player radius
+  revealPlayerRadius(newGrid, nx, ny);
   newState.grid = newGrid;
+  
+  const currentTile = newGrid[ny][nx];
   
   if (currentTile.type === 'Trap') {
     newState.lives -= 1;
-    currentTile.type = 'Safe'; // Disarm
-    newState.message = 'Trap triggered! -1 Life';
+    currentTile.type = 'Safe'; // Disarm trap
+    newState.message = 'Trap hit! -1 Life';
     if (newState.lives <= 0) {
       newState.status = 'gameover';
-      newState.message = 'SYSTEM CRITICAL: GAME OVER';
+      newState.message = 'GAME OVER';
     }
   } else if (currentTile.type === 'Lava') {
     newState.lives -= 1;
-    newState.message = 'Stepped on Lava! Burn damage. -1 Life';
+    newState.message = 'Stepped on Lava! -1 Life';
     if (newState.lives <= 0) {
       newState.status = 'gameover';
     }
   } else if (currentTile.type === 'Energy') {
     newState.energy += 1;
     newState.score += 50;
+    
+    // Restore health when collecting energy (Max 5)
+    if (newState.lives < 5) {
+      newState.lives += 1;
+      newState.message = 'Energy cell collected! System recovered +1 Life';
+    } else {
+      newState.message = 'Energy cells collected! +50 pts';
+    }
     currentTile.type = 'Safe';
-    newState.message = 'Energy cells collected! +50';
   } else if (currentTile.type === 'Key') {
     newState.hasKey = true;
     currentTile.type = 'Safe';
-    newState.message = 'Access Key acquired! Unlock the exit door.';
+    newState.message = 'Access key acquired! Exit unlocked.';
   } else if (currentTile.type === 'Door') {
-    currentTile.type = 'Safe'; // Door unlocked
-    newState.message = 'Door unlocked. Path to exit is clear.';
+    currentTile.type = 'Safe';
+    newState.message = 'Door unlocked. Clear path to exit.';
   } else if (currentTile.type === 'Portal') {
-    // Find the other portal on the grid
     let px = nx;
     let py = ny;
     for (let y = 0; y < height; y++) {
@@ -188,19 +210,19 @@ export const movePlayer = (state: GameState, dx: number, dy: number): GameState 
       }
     }
     newState.playerPosition = { x: px, y: py };
-    newGrid[py][px].isRevealed = true;
-    newState.message = 'Teleported through the void grid!';
+    revealPlayerRadius(newGrid, px, py);
+    newState.message = 'Teleported across the shadow dimensions!';
   } else if (currentTile.type === 'Exit') {
     newState.status = 'victory';
     newState.score += 1000 + (newState.timeRemaining * 10);
-    newState.message = 'SECTOR SECURED! Proceed to next level.';
+    newState.message = 'SECTOR SECURED!';
   }
   
-  // After moving, check if collided with any enemy
+  // Check collision with enemies after player moves
   newState.enemies.forEach(enemy => {
     if (enemy.x === newState.playerPosition.x && enemy.y === newState.playerPosition.y) {
       newState.lives -= 1;
-      newState.message = 'Alert! Collided with a moving hazard! -1 Life';
+      newState.message = 'Shield breach! Enemy contact! -1 Life';
       if (newState.lives <= 0) {
         newState.status = 'gameover';
       }
@@ -210,7 +232,7 @@ export const movePlayer = (state: GameState, dx: number, dy: number): GameState 
   return newState;
 };
 
-// Enemy behavior
+// Turn-based enemy movement
 export const updateEnemies = (state: GameState): GameState => {
   if (state.status !== 'playing') return state;
   
@@ -222,11 +244,10 @@ export const updateEnemies = (state: GameState): GameState => {
     let y_pos = enemy.y;
     
     if (enemy.type === 'Chaser') {
-      // Direct path finding (chase player)
       const dx = Math.sign(state.playerPosition.x - ex);
       const dy = Math.sign(state.playerPosition.y - y_pos);
       
-      // Try to move on the axis that brings it closer
+      // Chaser only moves on one axis per turn (horizontal or vertical)
       if (Math.abs(state.playerPosition.x - ex) > Math.abs(state.playerPosition.y - y_pos)) {
         if (ex + dx >= 0 && ex + dx < width && state.grid[y_pos][ex + dx].type !== 'Wall') {
           ex += dx;
@@ -241,7 +262,7 @@ export const updateEnemies = (state: GameState): GameState => {
         }
       }
     } else {
-      // Patrol: random movement
+      // Patrol (moves randomly)
       const directions = [{x: 0, y: -1}, {x: 0, y: 1}, {x: -1, y: 0}, {x: 1, y: 0}];
       const dir = directions[Math.floor(Math.random() * directions.length)];
       if (ex + dir.x >= 0 && ex + dir.x < width && y_pos + dir.y >= 0 && y_pos + dir.y < height && state.grid[y_pos + dir.y][ex + dir.x].type !== 'Wall') {
@@ -259,7 +280,7 @@ export const updateEnemies = (state: GameState): GameState => {
   newEnemies.forEach(enemy => {
     if (enemy.x === newState.playerPosition.x && enemy.y === newState.playerPosition.y) {
       newState.lives -= 1;
-      newState.message = 'Alert! Caught by a moving hazard! -1 Life';
+      newState.message = 'Shield breach! Enemy contact! -1 Life';
       if (newState.lives <= 0) {
         newState.status = 'gameover';
       }
