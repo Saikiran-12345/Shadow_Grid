@@ -16,11 +16,11 @@ export const useSafeLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Safe' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Safe' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Safe' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Safe' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">SA</span>;
+    if ('Safe' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Safe' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Safe' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Safe' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'SA');
   };
 
   return { getStyles, getIcon };

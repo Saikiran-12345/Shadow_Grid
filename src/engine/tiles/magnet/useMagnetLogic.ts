@@ -16,11 +16,11 @@ export const useMagnetLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Magnet' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Magnet' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Magnet' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Magnet' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">MA</span>;
+    if ('Magnet' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Magnet' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Magnet' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Magnet' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'MA');
   };
 
   return { getStyles, getIcon };

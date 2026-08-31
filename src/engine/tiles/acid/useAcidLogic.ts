@@ -16,11 +16,11 @@ export const useAcidLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Acid' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Acid' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Acid' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Acid' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">AC</span>;
+    if ('Acid' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Acid' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Acid' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Acid' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'AC');
   };
 
   return { getStyles, getIcon };

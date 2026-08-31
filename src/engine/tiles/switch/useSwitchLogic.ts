@@ -16,11 +16,11 @@ export const useSwitchLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Switch' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Switch' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Switch' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Switch' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">SW</span>;
+    if ('Switch' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Switch' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Switch' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Switch' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'SW');
   };
 
   return { getStyles, getIcon };

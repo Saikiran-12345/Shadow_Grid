@@ -16,11 +16,11 @@ export const useBumperLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Bumper' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Bumper' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Bumper' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Bumper' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">BU</span>;
+    if ('Bumper' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Bumper' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Bumper' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Bumper' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'BU');
   };
 
   return { getStyles, getIcon };

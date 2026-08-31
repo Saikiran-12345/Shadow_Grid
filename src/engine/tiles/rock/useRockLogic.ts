@@ -16,11 +16,11 @@ export const useRockLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Rock' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Rock' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Rock' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Rock' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">RO</span>;
+    if ('Rock' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Rock' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Rock' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Rock' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'RO');
   };
 
   return { getStyles, getIcon };

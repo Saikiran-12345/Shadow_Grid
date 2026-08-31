@@ -16,11 +16,11 @@ export const useWindLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Wind' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Wind' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Wind' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Wind' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">WI</span>;
+    if ('Wind' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Wind' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Wind' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Wind' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'WI');
   };
 
   return { getStyles, getIcon };

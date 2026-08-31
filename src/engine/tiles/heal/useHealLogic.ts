@@ -16,11 +16,11 @@ export const useHealLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Heal' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Heal' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Heal' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Heal' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">HE</span>;
+    if ('Heal' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Heal' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Heal' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Heal' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'HE');
   };
 
   return { getStyles, getIcon };

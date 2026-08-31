@@ -16,11 +16,11 @@ export const usePortalLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Portal' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Portal' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Portal' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Portal' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">PO</span>;
+    if ('Portal' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Portal' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Portal' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Portal' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'PO');
   };
 
   return { getStyles, getIcon };

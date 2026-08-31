@@ -16,11 +16,11 @@ export const useGoldLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Gold' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Gold' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Gold' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Gold' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">GO</span>;
+    if ('Gold' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Gold' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Gold' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Gold' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'GO');
   };
 
   return { getStyles, getIcon };

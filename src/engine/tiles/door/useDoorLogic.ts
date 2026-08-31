@@ -16,11 +16,11 @@ export const useDoorLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Door' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Door' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Door' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Door' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">DO</span>;
+    if ('Door' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Door' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Door' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Door' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'DO');
   };
 
   return { getStyles, getIcon };

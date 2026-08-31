@@ -16,11 +16,11 @@ export const useSpidersLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Spiders' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Spiders' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Spiders' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Spiders' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">SP</span>;
+    if ('Spiders' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Spiders' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Spiders' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Spiders' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'SP');
   };
 
   return { getStyles, getIcon };

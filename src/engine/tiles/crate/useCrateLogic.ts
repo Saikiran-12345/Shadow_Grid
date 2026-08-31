@@ -16,11 +16,11 @@ export const useCrateLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Crate' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Crate' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Crate' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Crate' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">CR</span>;
+    if ('Crate' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Crate' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Crate' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Crate' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'CR');
   };
 
   return { getStyles, getIcon };

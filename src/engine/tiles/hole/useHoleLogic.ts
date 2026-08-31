@@ -16,11 +16,11 @@ export const useHoleLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Hole' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Hole' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Hole' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Hole' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">HO</span>;
+    if ('Hole' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Hole' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Hole' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Hole' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'HO');
   };
 
   return { getStyles, getIcon };

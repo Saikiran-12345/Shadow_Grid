@@ -16,11 +16,11 @@ export const useWallLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Wall' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Wall' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Wall' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Wall' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">WA</span>;
+    if ('Wall' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Wall' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Wall' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Wall' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'WA');
   };
 
   return { getStyles, getIcon };

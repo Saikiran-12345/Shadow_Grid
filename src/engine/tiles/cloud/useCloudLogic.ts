@@ -16,11 +16,11 @@ export const useCloudLogic = (isRevealed: boolean, isActive: boolean) => {
 
   const getIcon = () => {
     if (!isRevealed) return null;
-    if ('Cloud' === 'Trap') return <span className="font-bold text-lg">×</span>;
-    if ('Cloud' === 'Energy') return <span className="font-bold text-lg">⚡</span>;
-    if ('Cloud' === 'Exit') return <span className="font-bold text-lg">⚑</span>;
-    if ('Cloud' === 'Wall') return <div className="w-full h-full bg-slate-800 border border-slate-950"></div>;
-    return <span className="text-xs opacity-30">CL</span>;
+    if ('Cloud' === 'Trap') return React.createElement('span', { className: 'font-bold text-lg' }, '×');
+    if ('Cloud' === 'Energy') return React.createElement('span', { className: 'font-bold text-lg' }, '⚡');
+    if ('Cloud' === 'Exit') return React.createElement('span', { className: 'font-bold text-lg' }, '⚑');
+    if ('Cloud' === 'Wall') return React.createElement('div', { className: 'w-full h-full bg-slate-800 border border-slate-950' });
+    return React.createElement('span', { className: 'text-xs opacity-30' }, 'CL');
   };
 
   return { getStyles, getIcon };
